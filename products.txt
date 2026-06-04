@@ -1,0 +1,11 @@
+102|Keyboard|2500|10
+103|Mouse|1200|15
+105|Headphones|4000|7
+106|Smart Watch|12000|8
+107|USB Cable|500|20
+108|Speaker|4500|6
+109|Mobile Phone|65000|3
+110|Power Bank|3000|9
+143|dgfdsg|87879|3
+120|ghushjjjj|56900|2
+3565|ffhgjh|478|2
